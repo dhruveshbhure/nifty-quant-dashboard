@@ -1,16 +1,16 @@
 {
   "goldilocks": {
     "metrics": {
-      "total_trades": 14,
-      "win_rate": 71.4,
+      "total_trades": 15,
+      "win_rate": 73.3,
       "losing_trades": 4,
-      "net_pnl": 24544.0,
-      "gross_pnl": 30704.0,
-      "roi": 61.36,
-      "ending_equity": 64544.0,
+      "net_pnl": 29229.35,
+      "gross_pnl": 35829.35,
+      "roi": 73.07,
+      "ending_equity": 69229.35,
       "max_dd": -20.71,
       "max_dd_inr": -16862.85,
-      "profit_factor": 2.46
+      "profit_factor": 2.73
     },
     "chart": {
       "dates": [
@@ -27,7 +27,8 @@
         "2026-06-19",
         "2026-09-02",
         "2026-09-03",
-        "2026-09-09"
+        "2026-09-09",
+        "2027-01-01"
       ],
       "roi": [
         9.45,
@@ -43,7 +44,8 @@
         94.17,
         81.59,
         71.05,
-        61.36
+        61.36,
+        73.07
       ],
       "drawdown": [
         0.0,
@@ -59,7 +61,8 @@
         -4.59,
         -10.77,
         -15.95,
-        -20.71
+        -20.71,
+        -14.96
       ]
     },
     "trades": [
@@ -202,6 +205,16 @@
         "Net_Pts": -56.85,
         "Gross_PnL": -3435.35,
         "Net_PnL": -3875.35
+      },
+      {
+        "Date": "2027-01-01",
+        "Type": "Bull Put",
+        "ADX": 24.12,
+        "Status": "Target (Max Profit)",
+        "Gross_Pts": 78.85,
+        "Net_Pts": 74.85,
+        "Gross_PnL": 5125.35,
+        "Net_PnL": 4685.35
       }
     ]
   }
